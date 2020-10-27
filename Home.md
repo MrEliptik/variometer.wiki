@@ -1,4 +1,8 @@
-Welcome to the variometer wiki!
+# Welcome to the ESP32 variometer wiki!
+
+<p align="center">
+    <img src="https://github.com/MrEliptik/variometer/blob/main/MEDIAS/vario_banner.png" width=640>
+</p>
 
 ## Table of contents
 
